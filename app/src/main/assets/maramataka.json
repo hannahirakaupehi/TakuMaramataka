@@ -1,0 +1,243 @@
+[
+  {
+
+    "phase": "Whiro",
+    "moon": "New moon. Reflection",
+    "energy": "moderate",
+    "activities": ["Noho puku", "Cleanse your environment", "Stay close to home"],
+    "kōrero": "Me pūmahara! Be insightful and strategic. The moon moves in the underworld.",
+    "notes": "Be aware Whiro lurks, peering over the horizon. Rises with the sun."
+  },
+  {
+
+    "phase": "Tirea",
+    "moon": "New moon. Reflection",
+    "energy": "moderate",
+    "activities": ["Rest", "Observe nature", "Review and reflect"],
+    "kōrero": "Me auaha! Be creative. The moon rests on the horizon.",
+    "notes": "Expanding radiance from the horizon."
+  },
+  {
+    "phase": "Ōhoata",
+    "moon": "New moon. Reflection",
+    "energy": "moderate",
+    "activities": ["Meditate", "Start new projects", "Gentle movement, walk"],
+    "kōrero": "Me auaha! Be creative. The moon has appeared and she has shed her light.",
+    "notes": "Reaching, rising upwards."
+  },
+  {
+    "phase": "Ōuenuku",
+    "moon": "New moon. Reflection",
+    "energy": "moderate",
+    "activities": ["Whānau kōrero", "Star watching", "Aspirational thinking, planning"],
+    "kōrero": "Me auaha! Be creative. Time to connect with celestial rhythms.",
+    "notes": "Rainbow bright."
+  },
+  {
+    "phase": "Okoro",
+    "moon": "Waxing crescent. Evaluate",
+    "energy": "moderate",
+    "activities": ["Share stories", "Plans become mahi", "Be aware incoming Tamatea"],
+    "kōrero": "Me auaha! Be creative. Balanced energy. Good for planning.",
+    "notes": "Intentions defined. Take heed of nature's unpredictable moods."
+  },
+  {
+    "phase": "Tamatea-Āio",
+    "moon": "Waxing crescent. Evaluate",
+    "energy": "unpredictable",
+    "activities": ["Go fishing with caution", "Prepare fishing gear", "Tidy your workspace"],
+    "kōrero": "Me tūpato! Be careful. The moon grows larger.",
+    "notes": "Tamatea is unsettled."
+  },
+  {
+    "phase": "Tamatea-ā-ngana",
+    "moon": "Waxing crescent. Evaluate",
+    "energy": "unpredictable",
+    "activities": ["Careful when making decisions", "Observe tides"],
+    "kōrero": "Me tūpato! Be careful! The moon grows higher still.",
+    "notes": "Tamatea is threatening, dangerous."
+  },
+  {
+    "phase": "Tamatea-Kai-ariki",
+    "moon": "Waxing crescent. Evaluate",
+    "energy": "unpredictable",
+    "activities": ["Careful with words at hui", "Beach walk"],
+    "kōrero": "Me tūpato! Be careful. The moon has begun to shine brightly.",
+    "notes": "Tamatea is in a devouring mood."
+  },
+  {
+    "phase": "Tamatea Tuhāhā",
+    "moon": "Waxing crescent. Evaluate",
+    "energy": "unpredictable",
+    "activities": ["Conscious of patience and understanding", "Be mindful of self-talk"],
+    "kōrero": "Me tūpato! Be careful. The moon shines bright.",
+    "notes": "Tamatea is in a destructive mood."
+  },
+  {
+    "phase": "Ariroa",
+    "moon": "Waxing crescent. Evaluate",
+    "energy": "moderate",
+    "activities": ["Practice mindfulness", "Walk in nature, near cleansing waters"],
+    "kōrero": "Me whakaroau! Be still. Water-focused energy. Gentle movement.",
+    "notes": "Nature wears a disguise."
+  },
+  {
+    "phase": "Huna",
+    "moon": "Waxing crescent. Evaluate",
+    "energy": "low",
+    "activities": ["Productivity is challenged", "Hydrate and rest"],
+    "kōrero": "Me mataara! Be aware. Flowing energy. Honour wai. The eyes of fish are closed",
+    "notes": "All is hidden away."
+  },
+  {
+    "phase": "Mawharu",
+    "moon": "First quarter. Initiate",
+    "energy": "high",
+    "activities": ["Connect and support others", "Wānanga! Develop ideas"],
+    "kōrero": "Me ohaoha! Be generous! Time to give back to the whenua and whānau.",
+    "notes": "Everything is exposed, plentiful; take at will."
+  },
+  {
+    "phase": "Ōhua",
+    "moon": ".Waxing gibbous. Productive",
+    "energy": "low",
+    "activities": ["Wānanga! discuss projects and progress", "Be gentle and open"],
+    "kōrero": "Me matua mōhio! Be knowing. Unlucky for food-seeking. Pause and reflect.",
+    "notes": "Time of pronouncment."
+  },
+  {
+    "phase": "Ātua Whakahaehae",
+    "moon": ".Waxing gibbous. Productive",
+    "energy": "low improving",
+    "activities": ["Karakia", "Garden with tamariki", "Envision the month ahead"],
+    "kōrero": "Me matua mōhio. Be knowing. Favourable for planting and regeneration.",
+    "notes": "The gods are in a fearsome mood."
+  },
+  {
+    "phase": "Ōturu",
+    "moon": ".Waxing gibbous. Productive",
+    "energy": "high",
+    "activities": ["Plan meals", "Continue or start projects"],
+    "kōrero": "Me ngākau rorotu! Be optimistic. High energy. Good for productivity.",
+    "notes": "Calm and beauty approaches."
+  },
+  {
+    "phase": "Te Rākaunui",
+    "moon": "Full moon. Abundance",
+    "energy": "high",
+    "activities": ["Celebrate", "Host hui", "Plant above ground crops"],
+    "kōrero": "Me whai tikanga! Be purposeful. Full moon. Peak energy. Avoid eel fishing.",
+    "notes": "The transcendent apex. Rises as the sun sets."
+  },
+  {
+    "phase": "Rākaumatohi",
+    "moon": "Waxing gibbous. Growth",
+    "energy": "high",
+    "activities": ["Harvest", "Share kai", "Underground crops planted grow large, but few"],
+    "kōrero": "Me whai tikanga! Be purposeful. The moon begins to wane.",
+    "notes": "The evergreen spiritual acknowledgement."
+  },
+  {
+    "phase": "Takirau",
+    "moon": "Waxing gibbous. Growth",
+    "energy": "high decreasing",
+    "activities": ["Weed garden", "Compost", "Planting today yields many, but small"],
+    "kōrero": "Me whakarite! Be ready. Give back to the soil. Prepare for next cycle.",
+    "notes": "Multitudinous but miniature."
+  },
+  {
+    "phase": "Oike",
+    "moon": "Waxing gibbous. Growth",
+    "energy": "high descending",
+    "activities": ["Bush walk", "Learn native trees", "Whakapaipai tō whare"],
+    "kōrero": "Me mahira! Be curious. Give back to the ngāhere. Observe nature's rhythms.",
+    "notes": "Obstructiveness (unproductive)."
+  },
+  {
+    "phase": "Korekore Tuatahi",
+    "moon": "Third Quarter. Prepare",
+    "energy": "low",
+    "activities": ["Forest clean-up", "Spend time with those who need"],
+    "kōrero": "Me tau. Be calm. Regenerative energy. Honour Te Wao Nui.",
+    "notes": "Nothingness, emptiness."
+  },
+  {
+    "phase": "Korekore-Rawea",
+    "moon": "Third Quarter. Prepare",
+    "energy": "low",
+    "activities": ["Clean house", "Wānanga - intellectual discourse"],
+    "kōrero": "Me tau. Be calm. Low energy. Give back to Papatūānuku.",
+    "notes": "Nature is closing up."
+  },
+  {
+    "phase": "Korekore-Whakapiri",
+    "moon": "Third Quarter. Prepare",
+    "energy": "low improving",
+    "activities": ["Prepare for productive days ahead", "Tidy garden"],
+    "kōrero": "Me tau. Be calm. Still low energy. Gentle mahi.",
+    "notes": "Insubstantial (merging into the meagre fertility of Tangaroa-ā-mua."
+  },
+  {
+    "phase": "Tangaroa-ā-mua",
+    "moon": "Waning gibbous. Activate",
+    "energy": "high",
+    "activities": ["Go fishing", "Plant seedlings", "Start this productive phase with clarity and purpose"],
+    "kōrero": "Me pukumahi! Be productive. Favourable for kai gathering.",
+    "notes": "Improving with the evening."
+  },
+  {
+    "phase": "Tangaroa-a-roto",
+    "moon": "Waning gibbous. Activate",
+    "energy": "high",
+    "activities": ["Fish", "Prepare garden beds", "Mahi with purposeful intention"],
+    "kōrero": "Me pukumahi! Be productive. Tangaroa supports abundance.",
+    "notes": "Productiveness from within."
+  },
+  {
+    "phase": "Tangaroa-Whakapau",
+    "moon": "Waning gibbous. Activate",
+    "energy": "high",
+    "activities": ["Fishing", "Garden maintenance", "prioritise physical wellbeing plan for month"],
+    "kōrero": "Me pukumahi! Be productive. Still good for kai gathering.",
+    "notes": "Widespread peak productiveness."
+  },
+  {
+    "phase": "Tangaroa-Whāriki Kiokio",
+    "moon": "Waning gibbous. Activate",
+    "energy": "high",
+    "activities": ["Bush walk", "Tree care", "Practice gratitude for life's abundance"],
+    "kōrero": "Me pukumahi! Be productive. Give back to the forest.",
+    "notes": "Complete fulfilled productiveness."
+  },
+  {
+    "phase": "Ōtāne",
+    "moon": "Third Quarter. Transition",
+    "energy": "high",
+    "activities": ["Planting", "Fishing and eeling", "planning, preparing"],
+    "kōrero": "Me pukumahi! Be productive. The moon has nearly set.",
+    "notes": "Blessings from Tāne (god of creation)."
+  },
+  {
+    "phase": "Ōrongonui",
+    "moon": "Waning crescent. Rejuvenate",
+    "energy": "high",
+    "activities": ["Planting", "Fishing and eeling", "planning, preparing"],
+    "kōrero": "Me pukumahi! Be productive. Final night. Prepare for Whiro.",
+    "notes": "All pervading positiveness, empowered by Rongo."
+  },
+  {
+    "phase": "Ōmutu",
+    "moon": "Waning crescent. Rejuvenate",
+    "energy": "high decreasing",
+    "activities": ["Complete outstanding tasks", "Seed preparation"],
+    "kōrero": "Me whai whakaaro! The moon is disappearing.",
+    "notes": "Closure approaching."
+  },{
+  "phase": "Mutuwhenua",
+  "moon": "Waning crescent. Rejuvenate",
+  "energy": "low",
+  "activities": ["Clean up", "Seed preparation", "Research future ideas and opportunities"],
+  "kōrero": "Me whai whakaaro! Be mindful. Final night. Prepare for Whiro.",
+  "notes": "Land's end. The termination."
+}
+]
